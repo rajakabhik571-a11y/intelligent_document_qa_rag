@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is the purpose of retrieval augmented generation?",
+    "expected_source": "sample_knowledge.txt",
+    "expected_keywords": ["retrieves", "external", "context"]
+  },
+  {
+    "question": "What are the main stages of a RAG pipeline?",
+    "expected_source": "sample_knowledge.txt",
+    "expected_keywords": ["chunking", "embedding", "retrieval", "generation"]
+  },
+  {
+    "question": "Why should a RAG system show source references?",
+    "expected_source": "sample_knowledge.txt",
+    "expected_keywords": ["verification", "source"]
+  }
+]
